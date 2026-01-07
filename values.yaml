@@ -1,0 +1,5 @@
+deployment:
+  imageRepo: 930832106480.dkr.ecr.us-east-1.amazonaws.com/roboshop/payment
+  imageVersion: IMAGE_VERSION
+service: 
+  servicePort: 8080
